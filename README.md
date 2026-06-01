@@ -15,12 +15,7 @@ This sample helps you understand the flexibility and power of CrewAI when buildi
 
 Follow these simple steps to get the project up and running on your local machine.
 
-### 1. Clone the Repository
 
-First, clone this GitHub repository to your local system:
-
-git clone https://github.com/rosidotidev/CrewAI-RAG-Sample.git
-cd CrewAI-RAG-Sample
 
 
 ### 2. Install Dependencies
